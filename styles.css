@@ -266,6 +266,18 @@ section h2::after {
     color: var(--accent-blue);
 }
 
+/* Collapsible headings: keep the triangle and heading on one line */
+.text-content details > summary {
+    cursor: pointer;
+    margin-top: 30px;     /* spacing that used to come from the h3 */
+    margin-bottom: 15px;
+}
+
+.text-content summary h3 {
+    display: inline;      /* sits next to the disclosure triangle */
+    margin: 0;
+}
+
 .text-content p {
     margin-bottom: 15px;
     font-size: 16px;
